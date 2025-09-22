@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+    <h1>Calculadora</h1>
+
+    <section class="inputs">
+      <label>
+         Ingrese el primer número
+        <input type="number" id="num1" value="2">
+      </label>
+
+      <label>
+        Ingrese el segundo número
+        <input type="number" id="num2" value="3">
+      </label>
+    </section>
+
+    <section class="buttons">
+      <button data-op="+">+</button>
+      <button data-op="-">-</button>
+      <button data-op="*">*</button>
+      <button data-op="/">/</button>
+      <button data-op="%">%</button>
+      <button data-op="^">xⁿ</button>
+    </section>
+
+    <section class="resultado">
+      <p>El resultado es: <span id="resultado"></span></p>
+    </section>
+  </main>
+  <script src="srcipts.js"> </script>
+</body>
+</html>
